@@ -1,0 +1,129 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Body general */
+  body {
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    background-color: #0f1115;
+    color: #f0f0f0;
+    padding: 2%;
+    line-height: 1.6;
+  }
+  
+  /* Header */
+  header {
+    text-align: center;
+    margin-bottom: 3%;
+  }
+  
+  header h1 {
+    font-size: 2.8em;
+    font-weight: 700;
+    color: #00ffe7;
+    text-shadow: 0 0 8px #00ffe7;
+  }
+  
+  header p {
+    font-size: 1.2em;
+    color: #aaa;
+  }
+  
+  /* Main container */
+  main {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  /* Selector de ejercicios */
+  #selector {
+    background-color: #1a1d23;
+    padding: 3%;
+    margin-bottom: 3%;
+    border-radius: 1%;
+    box-shadow: 0 0 15px rgba(0, 255, 231, 0.2);
+    border: 1px solid #00ffe7;
+  }
+  
+  #selector label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 1%;
+    font-size: 1.1em;
+    color: #00ffe7;
+  }
+  
+  #selector select {
+    width: 100%;
+    padding: 1%;
+    font-size: 1em;
+    margin-bottom: 2%;
+    border: 1px solid #00ffe7;
+    border-radius: 0.5%;
+    background-color: #0f1115;
+    color: #f0f0f0;
+  }
+  
+  #selector button {
+    width: 100%;
+    padding: 1.2%;
+    font-size: 1em;
+    background: linear-gradient(90deg, #00ffe7, #0077cc);
+    color: #0f1115;
+    font-weight: bold;
+    border: none;
+    border-radius: 0.5%;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+  }
+  
+  #selector button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 12px #00ffe7;
+  }
+  
+  /* Resultado */
+  #resultado {
+    background-color: #1a1d23;
+    padding: 3%;
+    border-radius: 1%;
+    box-shadow: 0 0 15px rgba(0, 255, 231, 0.2);
+    border: 1px solid #00ffe7;
+  }
+  
+  #resultado h2 {
+    font-size: 1.5em;
+    margin-bottom: 2%;
+    color: #00ffe7;
+    text-shadow: 0 0 5px #00ffe7;
+  }
+  
+  #resultado p {
+    margin-bottom: 1.5%;
+    font-size: 1em;
+    color: #f0f0f0;
+  }
+  
+  #resultado pre {
+    background-color: #0f1115;
+    padding: 2%;
+    border-radius: 0.5%;
+    font-family: monospace;
+    white-space: pre-wrap;
+    margin-bottom: 2%;
+    color: #00ffe7;
+    border: 1px solid #00ffe7;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    margin-top: 5%;
+    font-size: 0.9em;
+    color: #777;
+  }
+  
